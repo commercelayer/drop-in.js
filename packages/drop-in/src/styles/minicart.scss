@@ -112,10 +112,12 @@ cl-cart[type="mini"] {
     width: 1px;
     min-width: calc(
       100% - var(--cl-cart-mini-padding-x) - var(--cl-cart-mini-padding-x)
+      // biome-ignore lint/complexity/noImportantStyles : we need to override the default styles
     ) !important;
     min-height: calc(
       100% - var(--cl-cart-mini-padding-top) -
         var(--cl-cart-mini-padding-bottom)
+      // biome-ignore lint/complexity/noImportantStyles : we need to override the default styles
     ) !important;
     border: none;
     margin: var(--cl-cart-mini-padding-top) var(--cl-cart-mini-padding-x)
