@@ -36,6 +36,12 @@
     "pnpm": "10.4.0"
   },
   "packageManager": "pnpm@10.4.0",
+  "pnpm": {
+    "overrides": {
+      "replace-in-file>glob": "^14.0.6",
+      "nodemon>minimatch": "^11.0.8"
+    }
+  },
   "devDependencies": {
     "@biomejs/biome": "^2.6.3",
     "concurrently": "^10.0.6",
