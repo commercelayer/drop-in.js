@@ -1,13 +1,7 @@
 import { getConfig } from "@/apis/commercelayer/config"
 
 type LogType =
-  | "error"
-  | "info"
-  | "log"
-  | "warn"
-  | "group"
-  | "groupCollapsed"
-  | "groupEnd"
+  "error" | "info" | "log" | "warn" | "group" | "groupCollapsed" | "groupEnd"
 
 /**
  * Outputs a message to the Web console.
