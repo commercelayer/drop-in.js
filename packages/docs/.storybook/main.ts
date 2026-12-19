@@ -35,6 +35,7 @@ const storybookConfig: StorybookConfig = {
   features: {},
   staticDirs: ["../public"],
   core: {
+    allowedHosts: [".ts.net"],
     disableTelemetry: true,
     disableWhatsNewNotifications: true,
   },

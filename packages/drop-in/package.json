@@ -46,31 +46,31 @@
     "email": "marco.montalbano@commercelayer.io"
   },
   "dependencies": {
-    "@commercelayer/js-auth": "^8.0.2",
+    "@commercelayer/js-auth": "^8.1.1",
     "@commercelayer/organization-config": "^2.8.5",
     "@commercelayer/sdk": "^8.1.0",
-    "@types/lodash": "^4.17.27",
+    "@types/lodash": "^4.17.28",
     "@types/lodash-es": "^4.17.12",
     "iframe-resizer": "4.3.11",
     "js-cookie": "^3.0.8",
     "lodash-es": "^4.18.1",
-    "type-fest": "^5.10.0"
+    "type-fest": "^6.0.3"
   },
   "peerDependencies": {
     "@stencil/core": "^4.0.0"
   },
   "devDependencies": {
-    "@stencil/core": "^4.45.2",
-    "@stencil/sass": "3.3.3",
-    "@stencil/vitest": "^1.16.1",
+    "@stencil/core": "^4.45.6",
+    "@stencil/sass": "3.3.4",
+    "@stencil/vitest": "^1.16.3",
     "@types/iframe-resizer": "^4.0.0",
     "@types/js-cookie": "^3.0.6",
     "@types/node": "^22.20.5",
-    "@vitest/browser-playwright": "^5.0.5",
+    "@vitest/browser-playwright": "^5.1.2",
     "lodash": "^4.18.1",
-    "sass": "^1.106.1",
-    "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "sass": "^2.1.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "license": "MIT",
   "engines": {
